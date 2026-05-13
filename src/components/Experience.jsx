@@ -11,16 +11,16 @@ export default function Experience() {
             <div className="section-tag">Experience</div>
             <h2 className="section-title">Where I've <span>worked.</span></h2>
           </div>
-          <a href="#" style={{
+          <button type="button" style={{
             fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600,
             color: "var(--pink)", border: "1px solid rgba(232,64,154,0.3)",
             borderRadius: 8, padding: "10px 20px", textDecoration: "none",
-            transition: "all 0.2s",
+            transition: "all 0.2s", cursor: "pointer", background: "transparent",
           }}
           onMouseEnter={e => e.currentTarget.style.background = "rgba(232,64,154,0.1)"}
           onMouseLeave={e => e.currentTarget.style.background = "transparent"}>
             Download Resume ↓
-          </a>
+          </button>
         </div>
 
         <div style={{ position: "relative" }}>

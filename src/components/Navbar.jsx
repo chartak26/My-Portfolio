@@ -53,7 +53,7 @@ export default function Navbar() {
         <div className="hide-mobile" style={{ display: "flex", alignItems: "center", gap: 8 }}>
           {NAV_LINKS.map(l => (
             <button key={l} onClick={() => scrollTo(l)} style={{
-              background: "none", border: "none",
+              border: "none",
               fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 500,
               letterSpacing: "0.03em", padding: "8px 14px", borderRadius: 8,
               color: active === l ? "#fff" : "var(--muted)",
