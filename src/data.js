@@ -55,7 +55,7 @@ export const PROJECTS = [
     tags: ["React", "Node.js", "MongoDB", "Express","WebRTC", "Socket.io"],
     gradient: "linear-gradient(135deg, #f97316 0%, #ec4899 100%)",
     icon: "🛒",
-    demo: "#",
+    demo: "https://nex-call-imw6.vercel.app/",
     github: "https://github.com/chartak26/NexCall.git",
   },
   {
